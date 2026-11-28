@@ -25,6 +25,12 @@ export default function RootLayout({
     <html lang="ko">
       <head>
         <meta name="naver-site-verification" content="add1cd5cd597ce68e8c1ead9faf98899593045b5" />
+        <meta property="og:title" content="GSM 지에스엠 자동화세차기 | 제조·판매·시공" />
+        <meta property="og:description" content="지에스엠(GSM) 터널세차기, 문형세차기, 노터치세차기, 코인세차장 전문 제조·판매·시공 기업." />
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://www.gsmwash.co.kr/" />
+        <meta property="og:site_name" content="GSM 지에스엠 자동화세차기" />
+        <meta property="og:locale" content="ko_KR" />
       </head>
       <body>{children}</body>
     </html>
