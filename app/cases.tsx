@@ -1,0 +1,3 @@
+'use client';
+import {useEffect,useState} from 'react';import {api,Case,safeUrl} from './db';
+export default function Cases(){const [rows,setRows]=useState<Case[]>([]);const [error,setError]=useState('');useEffect(()=>{api('/rest/v1/cases?published=eq.true&order=created_at.desc').then(setRows).catch(()=>setError('시공 사례를 불러오지 못했습니다.'))},[]);return <>{error&&<p role="alert">{error}</p>}<div className="grid">{rows.map(r=><article key={r.id}>{safeUrl(r.image_url)&&<img className="caseImage" src={safeUrl(r.image_url)} alt={r.title} onError={e=>{e.currentTarget.style.display="none"}}/>}<h3>{r.title}</h3><p>{r.location} {r.description}</p>{safeUrl(r.youtube_url)&&<a href={safeUrl(r.youtube_url)} target="_blank" rel="noopener noreferrer">영상 보기</a>}</article>)}</div></>}
