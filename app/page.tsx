@@ -12,7 +12,9 @@ export default function Home(){return <><header><div className="wrap nav"><a hre
       <p>문의 및 회사정보</p>
       <h3><a href="tel:0316737985">031-673-7985</a></h3>
       <p>
-        MOBILE: <a href="tel:01090210010">010-9021-0010</a><br/>
+        <strong style={{fontSize: "22px"}}>
+  박성우 대표 : <a href="tel:01090210010">010-9021-0010</a>
+</strong><br/>
         FAX: 031-672-2697<br/>
         주소: 경기도 안성시 미양면 안골길 41-22 6동<br/>
         이메일: <a href="mailto:gsm1221@naver.com">gsm1221@naver.com</a>
