@@ -26,3 +26,9 @@ export default function Home(){return <><header><div className="wrap nav"><a hre
     </div>
   </div>
 </section>
+</main>
+<footer className="wrap">
+  © 2026 GSM자동화세차기. All Rights Reserved. | 홈페이지 관리자 : 박장호 차장 | <a href="/admin">관리자</a>
+</footer>
+</>}
+
