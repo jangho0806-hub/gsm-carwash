@@ -3,3 +3,11 @@ Allow: /
 Disallow: /admin
 
 Sitemap: https://www.gsmwash.co.kr/sitemap.xml
+
+User-agent: *
+Allow: /
+Disallow: /admin
+
+Sitemap: https://www.gsmwash.co.kr/sitemap.xml
+
+#DaumWebMasterTool:89b4650b46615193bc58fe94c2d431757439e13428943c15294cc1ad6cb0de3d:XWSu46agU1ZL7AzpmFyrow==
